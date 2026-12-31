@@ -1,0 +1,8 @@
+order_id,route_id,stop_sequence,recipient,address,latitude,longitude,window_start,window_end,weight_kg,notes
+PED-2001,RUTA-A,1,DEST-101,"Calle Ejemplo 1, Colonia Muestra",19.4326,-99.1332,09:00,11:00,2.0,Fila correcta
+PED-2001,RUTA-A,2,DEST-102,"Calle Ejemplo 2, Colonia Muestra",19.4400,-99.1400,10:00,12:00,1.0,Duplicado de PED-2001
+PED-2002,RUTA-A,3,DEST-103,"Calle Ejemplo 3, Colonia Muestra",999,-99.1500,11:00,13:00,1.0,Latitud imposible
+PED-2003,RUTA-A,4,DEST-104,"Calle Ejemplo 4, Colonia Muestra",19.4500,-99.1500,13:00,11:00,1.0,Ventana invertida
+PED-2004,RUTA-B,1,=2+2,"Calle Ejemplo 5, Colonia Muestra",0,0,09:00,09:05,-3,"=HYPERLINK(""https://example.invalid"",""clic"")"
+PED-2005,RUTA-B,1,DEST-106,"Calle Ejemplo 6, Colonia Muestra",19.4200,-99.1600,08:00,21:00,1.0,"Parada repetida en RUTA-B y ventana de 13 h"
+,RUTA-B,2,DEST-107,"Calle Ejemplo 7, Colonia Muestra",19.4300,-99.1700,09:00,11:00,1.0,Sin order_id

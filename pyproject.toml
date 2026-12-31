@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "route-check-cli"
+version = "0.1.0"
+description = "Valida manifiestos diarios de reparto (CSV/Excel), compara cortes y envía registros limpios a dispatch-api."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Abraham (Mundo Neralu)" }]
+keywords = ["cli", "logistica", "manifiestos", "validacion", "csv", "excel"]
+dependencies = [
+    "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+route-check = "route_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,4 @@
+order_id,route_id,stop_sequence,recipient,address,latitude,longitude,window_start,window_end,weight_kg,notes
+PED-1001,RUTA-A,1,DEST-001,"Calle Ejemplo 123, Colonia Muestra",19.4326,-99.1332,09:00,11:00,2.5,
+PED-1002,RUTA-A,2,DEST-002,"Av. Ficticia 456, Colonia Muestra",19.4400,-99.1400,10:00,12:00,1.2,
+PED-1003,RUTA-A,3,DEST-003,"Calle Inventada 789, Colonia Muestra",19.4500,-99.1500,11:00,13:30,4.0,

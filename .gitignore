@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Entorno y secretos (la plantilla .env.example sí se versiona)
+.env
+.env.*
+!.env.example
+
+# Reportes y manifiestos reales: nunca al repo (las muestras sintéticas sí)
+*.report.csv
+rechazadas.csv
+cambios.csv
+/manifiesto*.csv
+/manifiesto*.xlsx
+!data/sample/
+
+# Sistema / editores
+.DS_Store
+.idea/
+.vscode/
